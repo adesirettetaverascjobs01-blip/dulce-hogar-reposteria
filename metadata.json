@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Dulce Hogar Repostería",
+  "description": "Repostería familiar en Las Palomas, Licey al Medio, Santiago. Bizcochos, galletas y postres por encargo para cumpleaños, bautizos y celebraciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
